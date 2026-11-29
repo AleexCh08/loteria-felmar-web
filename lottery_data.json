@@ -90,6 +90,42 @@
         "date": "2026-11-29"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "230 A",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "569 B",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "916 C",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "287 A",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "028 B",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "601 C",
+        "date": "2026-11-29"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "0 - Delfin",
@@ -123,6 +159,24 @@
         "lottery": "Lotto Activo",
         "time": "01:00 PM",
         "result": "33 - Pescado",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "02:00 PM",
+        "result": "23 - Cebra",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "1 - Carnero",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "04:00 PM",
+        "result": "10 - Tigre",
         "date": "2026-11-29"
     },
     {
@@ -162,6 +216,18 @@
         "date": "2026-11-29"
     },
     {
+        "lottery": "Granjita",
+        "time": "02:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "03:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-11-29"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "10 - Tigre",
@@ -195,6 +261,24 @@
         "lottery": "Guacharo",
         "time": "01:00 PM",
         "result": "15 - Zorro",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "02:00 PM",
+        "result": "35 - Jirafa",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "03:00 PM",
+        "result": "70 - Bisonte",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "04:00 PM",
+        "result": "64 - Gavilan",
         "date": "2026-11-29"
     },
     {
@@ -234,6 +318,18 @@
         "date": "2026-11-29"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "68 - Jaguar",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "03:30 PM",
+        "result": "56 - Tiburon",
+        "date": "2026-11-29"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "84 - Camaron",
@@ -267,6 +363,18 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "12 - Caballo",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "74 - Turpial",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "03:15 PM",
+        "result": "31 - Lapa",
         "date": "2026-11-29"
     },
     {
@@ -306,6 +414,24 @@
         "date": "2026-11-29"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "02:00 PM",
+        "result": "38 - Bufalo",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "04:00 PM",
+        "result": "17 - Pavo",
+        "date": "2026-11-29"
+    },
+    {
         "lottery": "Condor",
         "time": "01:00 PM",
         "result": "38 - Bufalo",
@@ -327,6 +453,18 @@
         "lottery": "Condor",
         "time": "12:00 PM",
         "result": "34 - Venado",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Condor",
+        "time": "02:00 PM",
+        "result": "07 - Perico",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Condor",
+        "time": "03:00 PM",
+        "result": "41 - Canguro",
         "date": "2026-11-29"
     },
     {
