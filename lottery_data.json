@@ -96,6 +96,12 @@
         "date": "2026-11-29"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "12:00 PM",
+        "result": "24 - Iguana",
+        "date": "2026-11-29"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "18 - Burro",
@@ -180,6 +186,12 @@
         "date": "2026-11-29"
     },
     {
+        "lottery": "Guacharito",
+        "time": "12:30 PM",
+        "result": "76 - Rinoceronte",
+        "date": "2026-11-29"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "84 - Camaron",
@@ -201,6 +213,12 @@
         "lottery": "Selva Plus",
         "time": "11:15 AM",
         "result": "71 - Guacamaya",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "12:15 PM",
+        "result": "93 - Gaviota",
         "date": "2026-11-29"
     },
     {
@@ -243,6 +261,12 @@
         "lottery": "Condor",
         "time": "11:00 AM",
         "result": "41 - Canguro",
+        "date": "2026-11-29"
+    },
+    {
+        "lottery": "Condor",
+        "time": "12:00 PM",
+        "result": "34 - Venado",
         "date": "2026-11-29"
     },
     {
