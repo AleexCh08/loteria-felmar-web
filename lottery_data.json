@@ -90,6 +90,24 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "132 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "275 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "003 C",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "010 A",
@@ -276,6 +294,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Guacharo",
+        "time": "02:00 PM",
+        "result": "37 - Tortuga",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "19 - Chivo",
@@ -384,6 +408,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "02:00 PM",
+        "result": "24 - Iguana",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "695 A",
@@ -423,6 +453,12 @@
         "lottery": "Condor",
         "time": "12:00 PM",
         "result": "55 - Osohormi",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Condor",
+        "time": "02:00 PM",
+        "result": "46 - Puma",
         "date": "2026-11-30"
     },
     {
