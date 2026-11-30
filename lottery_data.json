@@ -372,6 +372,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "5 - Leon",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "25 - Gallina",
@@ -423,6 +429,12 @@
         "lottery": "Granjita",
         "time": "04:00 PM",
         "result": "7 - Perico",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "9 - Aguila",
         "date": "2026-11-30"
     },
     {
@@ -540,6 +552,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "4 - Alacran",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "81 - Cuervo",
@@ -591,6 +609,12 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "11 - Gato",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "82 - Cucaracha",
         "date": "2026-11-30"
     },
     {
