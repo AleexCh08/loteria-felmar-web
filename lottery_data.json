@@ -144,6 +144,24 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "05:00 PM",
+        "result": "333 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "05:00 PM",
+        "result": "049 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "05:00 PM",
+        "result": "258 C",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "010 A",
@@ -159,6 +177,24 @@
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "407 C",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "04:45 PM",
+        "result": "165 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "04:45 PM",
+        "result": "463 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "04:45 PM",
+        "result": "739 C",
         "date": "2026-11-30"
     },
     {
@@ -180,6 +216,24 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Triple Caracas",
+        "time": "04:30 PM",
+        "result": "028 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "04:30 PM",
+        "result": "497 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "04:30 PM",
+        "result": "051 C",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Caliente",
         "time": "01:00 PM",
         "result": "657 A",
@@ -195,6 +249,24 @@
         "lottery": "Triple Caliente",
         "time": "01:00 PM",
         "result": "829 C",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "04:30 PM",
+        "result": "279 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "04:30 PM",
+        "result": "871 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "04:30 PM",
+        "result": "753 C",
         "date": "2026-11-30"
     },
     {
@@ -231,6 +303,18 @@
         "lottery": "Triple Zamorano",
         "time": "02:00 PM",
         "result": "946 C",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "134 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "629 C",
         "date": "2026-11-30"
     },
     {
@@ -396,6 +480,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Guacharo",
+        "time": "05:00 PM",
+        "result": "50 - Canario",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "19 - Chivo",
@@ -558,6 +648,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "05:00 PM",
+        "result": "6 - Rana",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "695 A",
@@ -573,6 +669,24 @@
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "340 C",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "246 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "365 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "951 C",
         "date": "2026-11-30"
     },
     {
@@ -615,6 +729,12 @@
         "lottery": "Condor",
         "time": "04:00 PM",
         "result": "32 - Ardilla",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Condor",
+        "time": "05:00 PM",
+        "result": "12 - Caballo",
         "date": "2026-11-30"
     },
     {
