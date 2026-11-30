@@ -258,6 +258,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "25 - Gallina",
@@ -435,6 +441,12 @@
         "lottery": "Selva Plus",
         "time": "02:15 PM",
         "result": "86 - Buey",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "03:15 PM",
+        "result": "56 - Tiburon",
         "date": "2026-11-30"
     },
     {
