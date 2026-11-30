@@ -234,6 +234,24 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "762 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "411 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "036 C",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Caracas",
         "time": "01:00 PM",
         "result": "172 A",
@@ -354,6 +372,18 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "07:00 PM",
+        "result": "074 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "07:00 PM",
+        "result": "269 C",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "9 - Aguila",
@@ -420,6 +450,12 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "07:00 PM",
+        "result": "0 - Delfin",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "25 - Gallina",
@@ -483,6 +519,12 @@
         "lottery": "Granjita",
         "time": "06:00 PM",
         "result": "6 - Rana",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "07:00 PM",
+        "result": "8 - Raton",
         "date": "2026-11-30"
     },
     {
@@ -687,6 +729,12 @@
         "lottery": "Selva Plus",
         "time": "06:15 PM",
         "result": "44 - Chiguire",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "07:15 PM",
+        "result": "57 - Pato",
         "date": "2026-11-30"
     },
     {
