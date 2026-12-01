@@ -36,6 +36,36 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "361 A",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "045 B",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "233 C",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "346 A",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "423 C",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "24 - Iguana",
@@ -51,6 +81,12 @@
         "lottery": "Lotto Activo",
         "time": "10:00 AM",
         "result": "2 - Toro",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "11:00 AM",
+        "result": "27 - Perro",
         "date": "2026-12-01"
     },
     {
@@ -72,6 +108,12 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Granjita",
+        "time": "11:00 AM",
+        "result": "5 - Leon",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "15 - Zorro",
@@ -87,6 +129,12 @@
         "lottery": "Guacharo",
         "time": "10:00 AM",
         "result": "42 - Tucan",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "11:00 AM",
+        "result": "40 - Avispa",
         "date": "2026-12-01"
     },
     {
@@ -141,6 +189,12 @@
         "lottery": "Lotto Chaima",
         "time": "10:00 AM",
         "result": "37 - Tortuga",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "11:00 AM",
+        "result": "13 - Mono",
         "date": "2026-12-01"
     },
     {
