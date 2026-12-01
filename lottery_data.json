@@ -288,6 +288,24 @@
         "date": "2026-11-30"
     },
     {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "732 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "959 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "419 C",
+        "date": "2026-11-30"
+    },
+    {
         "lottery": "Triple Caliente",
         "time": "01:00 PM",
         "result": "657 A",
@@ -321,6 +339,24 @@
         "lottery": "Triple Caliente",
         "time": "04:30 PM",
         "result": "753 C",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "613 A",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "716 B",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "388 C",
         "date": "2026-11-30"
     },
     {
@@ -663,6 +699,12 @@
         "lottery": "Guacharito",
         "time": "06:30 PM",
         "result": "10 - Tigre",
+        "date": "2026-11-30"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "07:30 PM",
+        "result": "74 - Turpial",
         "date": "2026-11-30"
     },
     {
