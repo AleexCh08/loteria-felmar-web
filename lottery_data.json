@@ -180,6 +180,24 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "04:45 PM",
+        "result": "687 A",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "04:45 PM",
+        "result": "627 B",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "04:45 PM",
+        "result": "470 C",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Triple Caracas",
         "time": "01:00 PM",
         "result": "487 A",
@@ -354,6 +372,12 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "15 - Zorro",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "19 - Chivo",
@@ -405,6 +429,12 @@
         "lottery": "Granjita",
         "time": "04:00 PM",
         "result": "17 - Pavo",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "33 - Pescado",
         "date": "2026-12-01"
     },
     {
@@ -522,6 +552,12 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "96 - Caballito De Mar",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "49 - Pereza",
@@ -573,6 +609,12 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "23 - Cebra",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "91 - Morrocoy",
         "date": "2026-12-01"
     },
     {
@@ -711,6 +753,12 @@
         "lottery": "Condor",
         "time": "04:00 PM",
         "result": "68 - Jaguar",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Condor",
+        "time": "05:00 PM",
+        "result": "32 - Ardilla",
         "date": "2026-12-01"
     },
     {
