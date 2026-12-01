@@ -162,6 +162,24 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "06:00 PM",
+        "result": "364 A",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "06:00 PM",
+        "result": "622 B",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "06:00 PM",
+        "result": "019 C",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "842 A",
@@ -375,6 +393,12 @@
         "lottery": "Lotto Activo",
         "time": "05:00 PM",
         "result": "15 - Zorro",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "06:00 PM",
+        "result": "5 - Leon",
         "date": "2026-12-01"
     },
     {
