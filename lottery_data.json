@@ -108,6 +108,24 @@
         "date": "2026-12-01"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "043 A",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "398 B",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "587 C",
+        "date": "2026-12-01"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "842 A",
@@ -278,6 +296,12 @@
     {
         "lottery": "Granjita",
         "time": "02:00 PM",
+        "result": "14 - Paloma",
+        "date": "2026-12-01"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "03:00 PM",
         "result": "14 - Paloma",
         "date": "2026-12-01"
     },
