@@ -90,6 +90,24 @@
         "date": "2026-12-02"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "220 A",
+        "date": "2026-12-02"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "486 B",
+        "date": "2026-12-02"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "956 C",
+        "date": "2026-12-02"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "754 A",
@@ -201,6 +219,12 @@
         "lottery": "Lotto Activo",
         "time": "01:00 PM",
         "result": "27 - Perro",
+        "date": "2026-12-02"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "02:00 PM",
+        "result": "33 - Pescado",
         "date": "2026-12-02"
     },
     {
@@ -360,6 +384,12 @@
         "date": "2026-12-02"
     },
     {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "45 - Garza",
+        "date": "2026-12-02"
+    },
+    {
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "33 - Pescado",
@@ -441,6 +471,12 @@
         "lottery": "Condor",
         "time": "12:00 PM",
         "result": "34 - Venado",
+        "date": "2026-12-02"
+    },
+    {
+        "lottery": "Condor",
+        "time": "02:00 PM",
+        "result": "66 - Lobo",
         "date": "2026-12-02"
     },
     {
