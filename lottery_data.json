@@ -126,6 +126,24 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "803 A",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "037 B",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "652 C",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "097 A",
@@ -399,6 +417,12 @@
         "lottery": "Guacharito",
         "time": "02:30 PM",
         "result": "16 - Oso",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "03:30 PM",
+        "result": "48 - Puercoespin",
         "date": "2026-12-03"
     },
     {
