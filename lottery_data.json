@@ -234,6 +234,18 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "695 A",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "462 C",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "26 - Vaca",
@@ -279,6 +291,12 @@
         "lottery": "Lotto Activo",
         "time": "03:00 PM",
         "result": "8 - Raton",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "04:00 PM",
+        "result": "10 - Tigre",
         "date": "2026-12-03"
     },
     {
@@ -330,6 +348,12 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "14 - Paloma",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "63 - Cangrejo",
@@ -375,6 +399,12 @@
         "lottery": "Guacharo",
         "time": "03:00 PM",
         "result": "45 - Garza",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "04:00 PM",
+        "result": "21 - Gallo",
         "date": "2026-12-03"
     },
     {
@@ -474,6 +504,12 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Selva Plus",
+        "time": "04:15 PM",
+        "result": "69 - Conejo",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "16 - Oso",
@@ -519,6 +555,12 @@
         "lottery": "Lotto Chaima",
         "time": "03:00 PM",
         "result": "21 - Gallo",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "04:00 PM",
+        "result": "40 - Avispa",
         "date": "2026-12-03"
     },
     {
@@ -573,6 +615,12 @@
         "lottery": "Condor",
         "time": "03:00 PM",
         "result": "65 - Arana",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Condor",
+        "time": "04:00 PM",
+        "result": "04 - Alacran",
         "date": "2026-12-03"
     },
     {
