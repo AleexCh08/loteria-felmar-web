@@ -54,6 +54,24 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "12:00 PM",
+        "result": "273 A",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "12:00 PM",
+        "result": "549 B",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "12:00 PM",
+        "result": "823 C",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "101 A",
@@ -63,6 +81,18 @@
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "143 C",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "12:00 PM",
+        "result": "356 A",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "12:00 PM",
+        "result": "252 C",
         "date": "2026-12-03"
     },
     {
@@ -120,6 +150,12 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Granjita",
+        "time": "12:00 PM",
+        "result": "32 - Ardilla",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "63 - Cangrejo",
@@ -174,6 +210,12 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Guacharito",
+        "time": "12:30 PM",
+        "result": "89 - Anguila",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "47 - Pavo Real",
@@ -195,6 +237,12 @@
         "lottery": "Selva Plus",
         "time": "11:15 AM",
         "result": "13 - Mono",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "12:15 PM",
+        "result": "3 - Ciempies",
         "date": "2026-12-03"
     },
     {
@@ -237,6 +285,12 @@
         "lottery": "Condor",
         "time": "11:00 AM",
         "result": "38 - Bufalo",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Condor",
+        "time": "12:00 PM",
+        "result": "16 - Oso",
         "date": "2026-12-03"
     },
     {
