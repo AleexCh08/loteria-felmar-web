@@ -186,6 +186,18 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "894 A",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "268 C",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "26 - Vaca",
@@ -348,6 +360,12 @@
         "date": "2026-12-03"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "16 - Oso",
+        "date": "2026-12-03"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "47 - Pavo Real",
@@ -381,6 +399,12 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "42 - Tucan",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "59 - Pantera",
         "date": "2026-12-03"
     },
     {
@@ -465,6 +489,12 @@
         "lottery": "Condor",
         "time": "12:00 PM",
         "result": "16 - Oso",
+        "date": "2026-12-03"
+    },
+    {
+        "lottery": "Condor",
+        "time": "02:00 PM",
+        "result": "19 - Chivo",
         "date": "2026-12-03"
     },
     {
