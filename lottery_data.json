@@ -282,6 +282,12 @@
         "date": "2026-12-04"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "04:00 PM",
+        "result": "23 - Cebra",
+        "date": "2026-12-04"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "36 - Culebra",
@@ -327,6 +333,12 @@
         "lottery": "Granjita",
         "time": "03:00 PM",
         "result": "3 - Ciempies",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "30 - Caiman",
         "date": "2026-12-04"
     },
     {
@@ -432,6 +444,12 @@
         "date": "2026-12-04"
     },
     {
+        "lottery": "Guacharito",
+        "time": "04:30 PM",
+        "result": "90 - Huron",
+        "date": "2026-12-04"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "43 - Mariposa",
@@ -477,6 +495,12 @@
         "lottery": "Selva Plus",
         "time": "03:15 PM",
         "result": "5 - Leon",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "04:15 PM",
+        "result": "39 - Lechuza",
         "date": "2026-12-04"
     },
     {
@@ -585,6 +609,12 @@
         "lottery": "Condor",
         "time": "03:00 PM",
         "result": "55 - Osohormi",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Condor",
+        "time": "04:00 PM",
+        "result": "07 - Perico",
         "date": "2026-12-04"
     },
     {
