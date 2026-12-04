@@ -108,6 +108,42 @@
         "date": "2026-12-04"
     },
     {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "462 A",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "364 B",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "870 C",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "153 A",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "583 B",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "354 C",
+        "date": "2026-12-04"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "986 A",
@@ -159,6 +195,12 @@
         "lottery": "Lotto Activo",
         "time": "12:00 PM",
         "result": "10 - Tigre",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "01:00 PM",
+        "result": "6 - Rana",
         "date": "2026-12-04"
     },
     {
@@ -264,6 +306,12 @@
         "date": "2026-12-04"
     },
     {
+        "lottery": "Guacharito",
+        "time": "01:30 PM",
+        "result": "71 - Guacamaya",
+        "date": "2026-12-04"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "43 - Mariposa",
@@ -291,6 +339,12 @@
         "lottery": "Selva Plus",
         "time": "12:15 PM",
         "result": "55 - Oso Hormiguero",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "01:15 PM",
+        "result": "64 - Gavilan",
         "date": "2026-12-04"
     },
     {
@@ -327,6 +381,30 @@
         "lottery": "Lotto Chaima",
         "time": "01:00 PM",
         "result": "11 - Gato",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "302 A",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "638 B",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "035 C",
+        "date": "2026-12-04"
+    },
+    {
+        "lottery": "Condor",
+        "time": "01:00 PM",
+        "result": "67 - Avestruz",
         "date": "2026-12-04"
     },
     {
