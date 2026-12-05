@@ -360,6 +360,12 @@
         "date": "2026-12-05"
     },
     {
+        "lottery": "Guacharo",
+        "time": "04:00 PM",
+        "result": "14 - Paloma",
+        "date": "2026-12-05"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "28 - Zamuro",
@@ -501,6 +507,12 @@
         "lottery": "Lotto Chaima",
         "time": "03:00 PM",
         "result": "34 - Venado",
+        "date": "2026-12-05"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "04:00 PM",
+        "result": "9 - Aguila",
         "date": "2026-12-05"
     },
     {
