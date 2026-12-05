@@ -1,5 +1,23 @@
 [
     {
+        "lottery": "Triple Chance",
+        "time": "09:00 AM",
+        "result": "069 A",
+        "date": "2026-12-05"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "09:00 AM",
+        "result": "597 B",
+        "date": "2026-12-05"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "09:00 AM",
+        "result": "376 C",
+        "date": "2026-12-05"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "15 - Zorro",
@@ -42,9 +60,21 @@
         "date": "2026-12-05"
     },
     {
+        "lottery": "Guacharito",
+        "time": "09:30 AM",
+        "result": "90 - Huron",
+        "date": "2026-12-05"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "17 - Pavo",
+        "date": "2026-12-05"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "09:15 AM",
+        "result": "7 - Perico",
         "date": "2026-12-05"
     },
     {
@@ -57,6 +87,12 @@
         "lottery": "Lotto Chaima",
         "time": "09:00 AM",
         "result": "45 - Garza",
+        "date": "2026-12-05"
+    },
+    {
+        "lottery": "Condor",
+        "time": "09:00 AM",
+        "result": "33 - Pescado",
         "date": "2026-12-05"
     }
 ]
