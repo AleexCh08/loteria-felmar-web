@@ -126,6 +126,24 @@
         "date": "2026-12-06"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "666 A",
+        "date": "2026-12-06"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "216 B",
+        "date": "2026-12-06"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "982 C",
+        "date": "2026-12-06"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "13 - Mono",
@@ -225,6 +243,12 @@
         "lottery": "Granjita",
         "time": "03:00 PM",
         "result": "27 - Perro",
+        "date": "2026-12-06"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "16 - Oso",
         "date": "2026-12-06"
     },
     {
@@ -330,6 +354,12 @@
         "date": "2026-12-06"
     },
     {
+        "lottery": "Guacharito",
+        "time": "04:30 PM",
+        "result": "57 - Pato",
+        "date": "2026-12-06"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "66 - Lobo",
@@ -375,6 +405,12 @@
         "lottery": "Selva Plus",
         "time": "03:15 PM",
         "result": "0 - Delfin",
+        "date": "2026-12-06"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "04:15 PM",
+        "result": "88 - Erizo De Mar",
         "date": "2026-12-06"
     },
     {
@@ -465,6 +501,12 @@
         "lottery": "Condor",
         "time": "03:00 PM",
         "result": "03 - Ciempies",
+        "date": "2026-12-06"
+    },
+    {
+        "lottery": "Condor",
+        "time": "04:00 PM",
+        "result": "35 - Jirafa",
         "date": "2026-12-06"
     },
     {
