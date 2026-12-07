@@ -372,6 +372,12 @@
         "date": "2026-12-07"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "8 - Raton",
+        "date": "2026-12-07"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "29 - Elefante",
@@ -423,6 +429,12 @@
         "lottery": "Granjita",
         "time": "04:00 PM",
         "result": "22 - Camello",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "23 - Zebra",
         "date": "2026-12-07"
     },
     {
@@ -540,6 +552,12 @@
         "date": "2026-12-07"
     },
     {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "61 - Panda",
+        "date": "2026-12-07"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "63 - Cangrejo",
@@ -591,6 +609,12 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "95 - Escarabajo",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "41 - Canguro",
         "date": "2026-12-07"
     },
     {
