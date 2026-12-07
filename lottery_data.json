@@ -234,6 +234,18 @@
         "date": "2026-12-07"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "750 A",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "763 C",
+        "date": "2026-12-07"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "33 - Pescado",
@@ -282,6 +294,12 @@
         "date": "2026-12-07"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "04:00 PM",
+        "result": "2 - Toro",
+        "date": "2026-12-07"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "29 - Elefante",
@@ -327,6 +345,12 @@
         "lottery": "Granjita",
         "time": "03:00 PM",
         "result": "0 - Delfin",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "22 - Camello",
         "date": "2026-12-07"
     },
     {
@@ -432,6 +456,12 @@
         "date": "2026-12-07"
     },
     {
+        "lottery": "Guacharito",
+        "time": "04:30 PM",
+        "result": "45 - Garza",
+        "date": "2026-12-07"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "63 - Cangrejo",
@@ -477,6 +507,12 @@
         "lottery": "Selva Plus",
         "time": "03:15 PM",
         "result": "20 - Cochino",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "04:15 PM",
+        "result": "95 - Escarabajo",
         "date": "2026-12-07"
     },
     {
@@ -585,6 +621,12 @@
         "lottery": "Condor",
         "time": "03:00 PM",
         "result": "71 - Guacamaya",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Condor",
+        "time": "04:00 PM",
+        "result": "18 - Burro",
         "date": "2026-12-07"
     },
     {
