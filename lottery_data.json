@@ -186,6 +186,12 @@
         "date": "2026-12-07"
     },
     {
+        "lottery": "Guacharo",
+        "time": "01:00 PM",
+        "result": "18 - Burro",
+        "date": "2026-12-07"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "23 - Cebra",
@@ -273,6 +279,12 @@
         "lottery": "Lotto Chaima",
         "time": "12:00 PM",
         "result": "41 - Canguro",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "01:00 PM",
+        "result": "21 - Gallo",
         "date": "2026-12-07"
     },
     {
