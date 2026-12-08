@@ -312,6 +312,12 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Guacharo",
+        "time": "03:00 PM",
+        "result": "19 - Chivo",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "69 - Conejo",
@@ -435,6 +441,12 @@
         "lottery": "Lotto Chaima",
         "time": "02:00 PM",
         "result": "26 - Vaca",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "54 - Grillo",
         "date": "2026-12-08"
     },
     {
