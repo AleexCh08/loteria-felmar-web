@@ -108,6 +108,24 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "179 A",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "212 B",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "650 C",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "052 A",
@@ -186,6 +204,18 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "349 A",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "075 C",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "22 - Camello",
@@ -228,6 +258,12 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "33 - Pescado",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "34 - Venado",
@@ -267,6 +303,12 @@
         "lottery": "Granjita",
         "time": "02:00 PM",
         "result": "1 - Carnero",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "03:00 PM",
+        "result": "11 - Gato",
         "date": "2026-12-08"
     },
     {
@@ -360,6 +402,12 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Guacharito",
+        "time": "03:30 PM",
+        "result": "31 - Lapa",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "77 - Pinguino",
@@ -399,6 +447,12 @@
         "lottery": "Selva Plus",
         "time": "02:15 PM",
         "result": "42 - Tucan",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "03:15 PM",
+        "result": "8 - Raton",
         "date": "2026-12-08"
     },
     {
@@ -495,6 +549,12 @@
         "lottery": "Condor",
         "time": "02:00 PM",
         "result": "65 - Arana",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Condor",
+        "time": "03:00 PM",
+        "result": "30 - Caiman",
         "date": "2026-12-08"
     },
     {
