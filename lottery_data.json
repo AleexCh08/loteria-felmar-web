@@ -18,6 +18,24 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "800 A",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "198 B",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "654 C",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "22 - Camello",
@@ -30,6 +48,12 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "10:00 AM",
+        "result": "20 - Cochino",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "34 - Venado",
@@ -39,6 +63,12 @@
         "lottery": "Granjita",
         "time": "09:00 AM",
         "result": "20 - Cochino",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "10:00 AM",
+        "result": "7 - Perico",
         "date": "2026-12-08"
     },
     {
