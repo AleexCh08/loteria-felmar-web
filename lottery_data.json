@@ -180,6 +180,24 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "957 A",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "479 B",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "584 C",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "052 A",
@@ -534,6 +552,12 @@
         "date": "2026-12-08"
     },
     {
+        "lottery": "Guacharo",
+        "time": "07:00 PM",
+        "result": "2 - Toro",
+        "date": "2026-12-08"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "69 - Conejo",
@@ -591,6 +615,12 @@
         "lottery": "Guacharito",
         "time": "05:30 PM",
         "result": "73 - Hipopotamo",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "06:30 PM",
+        "result": "3 - Ciempies",
         "date": "2026-12-08"
     },
     {
@@ -723,6 +753,48 @@
         "lottery": "Lotto Chaima",
         "time": "06:00 PM",
         "result": "10 - Tigre",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "07:00 PM",
+        "result": "45 - Garza",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "991 A",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "653 B",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "504 C",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "433 A",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "730 B",
+        "date": "2026-12-08"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "745 C",
         "date": "2026-12-08"
     },
     {
