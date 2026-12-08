@@ -1,356 +1,440 @@
 [
     {
-        "lottery": "Triple Chance",
+        "lottery": "Lotto Activo",
+        "time": "08:00 AM",
+        "result": "33 - Pescado",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
         "time": "09:00 AM",
-        "result": "856 A",
+        "result": "15 - Zorro",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
+        "lottery": "Lotto Activo",
+        "time": "10:00 AM",
+        "result": "21 - Gallo",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "11:00 AM",
+        "result": "13 - Mono",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "12:00 PM",
+        "result": "35 - Jirafa",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "01:00 PM",
+        "result": "24 - Iguana",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "02:00 PM",
+        "result": "14 - Paloma",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "9 - Aguila",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "04:00 PM",
+        "result": "2 - Toro",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "8 - Raton",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "06:00 PM",
+        "result": "3 - Ciempies",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "07:00 PM",
+        "result": "20 - Cochino",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "08:00 AM",
+        "result": "29 - Elefante",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
         "time": "09:00 AM",
-        "result": "012 B",
+        "result": "19 - Chivo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
+        "lottery": "Granjita",
+        "time": "10:00 AM",
+        "result": "2 - Toro",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "11:00 AM",
+        "result": "6 - Rana",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "12:00 PM",
+        "result": "4 - Alacran",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "01:00 PM",
+        "result": "1 - Carnero",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "02:00 PM",
+        "result": "21 - Gallo",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "03:00 PM",
+        "result": "0 - Delfin",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "22 - Camello",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "23 - Zebra",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "06:00 PM",
+        "result": "3 - Ciempies",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "07:00 PM",
+        "result": "1 - Carnero",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "08:00 AM",
+        "result": "64 - Gavilan",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Guacharo",
         "time": "09:00 AM",
-        "result": "948 C",
+        "result": "52 - Pulpo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "10:00 AM",
-        "result": "096 A",
+        "result": "23 - Cebra",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "10:00 AM",
-        "result": "362 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "10:00 AM",
-        "result": "482 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "11:00 AM",
-        "result": "629 A",
+        "result": "60 - Camaleon",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "11:00 AM",
-        "result": "871 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "11:00 AM",
-        "result": "398 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "12:00 PM",
-        "result": "635 A",
+        "result": "44 - Chiguire",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "12:00 PM",
-        "result": "111 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "12:00 PM",
-        "result": "950 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "01:00 PM",
-        "result": "593 A",
+        "result": "18 - Burro",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "01:00 PM",
-        "result": "241 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "01:00 PM",
-        "result": "185 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "02:00 PM",
-        "result": "100 A",
+        "result": "29 - Elefante",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "02:00 PM",
-        "result": "014 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "02:00 PM",
-        "result": "862 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "03:00 PM",
-        "result": "669 A",
+        "result": "10 - Tigre",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "03:00 PM",
-        "result": "458 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "03:00 PM",
-        "result": "923 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "04:00 PM",
-        "result": "144 A",
+        "result": "28 - Zamuro",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "04:00 PM",
-        "result": "073 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "04:00 PM",
-        "result": "264 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "05:00 PM",
-        "result": "894 A",
+        "result": "62 - Cachicamo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "05:00 PM",
-        "result": "168 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "05:00 PM",
-        "result": "582 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "06:00 PM",
-        "result": "904 A",
+        "result": "8 - Raton",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "06:00 PM",
-        "result": "639 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
-        "time": "06:00 PM",
-        "result": "225 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Chance",
+        "lottery": "Guacharo",
         "time": "07:00 PM",
-        "result": "540 A",
+        "result": "57 - Pato",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "07:00 PM",
-        "result": "016 B",
+        "lottery": "Guacharito",
+        "time": "08:30 AM",
+        "result": "23 - Cebra",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Chance",
-        "time": "07:00 PM",
-        "result": "939 C",
+        "lottery": "Guacharito",
+        "time": "09:30 AM",
+        "result": "80 - Murcielago",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zulia",
-        "time": "12:45 PM",
-        "result": "825 A",
+        "lottery": "Guacharito",
+        "time": "10:30 AM",
+        "result": "87 - Cabra",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zulia",
-        "time": "12:45 PM",
-        "result": "390 B",
+        "lottery": "Guacharito",
+        "time": "11:30 AM",
+        "result": "16 - Oso",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zulia",
-        "time": "12:45 PM",
-        "result": "542 C",
+        "lottery": "Guacharito",
+        "time": "12:30 PM",
+        "result": "43 - Mariposa",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zulia",
-        "time": "04:45 PM",
-        "result": "347 A",
+        "lottery": "Guacharito",
+        "time": "01:30 PM",
+        "result": "21 - Gallo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zulia",
-        "time": "04:45 PM",
-        "result": "586 B",
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "73 - Hipopotamo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zulia",
-        "time": "04:45 PM",
-        "result": "378 C",
+        "lottery": "Guacharito",
+        "time": "03:30 PM",
+        "result": "53 - Caracol",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caracas",
-        "time": "01:00 PM",
-        "result": "908 A",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Caracas",
-        "time": "01:00 PM",
-        "result": "991 B",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Caracas",
-        "time": "01:00 PM",
-        "result": "704 C",
-        "date": "2026-12-07"
-    },
-    {
-        "lottery": "Triple Caracas",
+        "lottery": "Guacharito",
         "time": "04:30 PM",
-        "result": "271 A",
+        "result": "45 - Garza",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caracas",
-        "time": "04:30 PM",
-        "result": "045 B",
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "61 - Panda",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caracas",
-        "time": "04:30 PM",
-        "result": "428 C",
+        "lottery": "Guacharito",
+        "time": "06:30 PM",
+        "result": "44 - Chiguire",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caliente",
-        "time": "01:00 PM",
-        "result": "617 A",
+        "lottery": "Guacharito",
+        "time": "07:30 PM",
+        "result": "17 - Pavo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caliente",
-        "time": "01:00 PM",
-        "result": "201 B",
+        "lottery": "Selva Plus",
+        "time": "08:15 AM",
+        "result": "63 - Cangrejo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caliente",
-        "time": "01:00 PM",
-        "result": "430 C",
+        "lottery": "Selva Plus",
+        "time": "09:15 AM",
+        "result": "31 - Lapa",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caliente",
-        "time": "04:30 PM",
-        "result": "738 A",
+        "lottery": "Selva Plus",
+        "time": "10:15 AM",
+        "result": "45 - Garza",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caliente",
-        "time": "04:30 PM",
-        "result": "955 B",
+        "lottery": "Selva Plus",
+        "time": "11:15 AM",
+        "result": "98 - Cocodrilo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Caliente",
-        "time": "04:30 PM",
-        "result": "426 C",
+        "lottery": "Selva Plus",
+        "time": "12:15 PM",
+        "result": "61 - Panda",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
+        "lottery": "Selva Plus",
+        "time": "01:15 PM",
+        "result": "60 - Camaleon",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "93 - Gaviota",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "03:15 PM",
+        "result": "20 - Cochino",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "04:15 PM",
+        "result": "95 - Escarabajo",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "41 - Canguro",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "06:15 PM",
+        "result": "87 - Cabra",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "07:15 PM",
+        "result": "22 - Camello",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "08:15 PM",
+        "result": "48 - Puercoespin",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "08:00 AM",
+        "result": "46 - Puma",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "09:00 AM",
+        "result": "11 - Gato",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Chaima",
         "time": "10:00 AM",
-        "result": "487 A",
+        "result": "5 - Leon",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
-        "time": "10:00 AM",
-        "result": "159 C",
+        "lottery": "Lotto Chaima",
+        "time": "11:00 AM",
+        "result": "24 - Iguana",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
+        "lottery": "Lotto Chaima",
         "time": "12:00 PM",
-        "result": "370 A",
+        "result": "41 - Canguro",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
-        "time": "12:00 PM",
-        "result": "905 C",
+        "lottery": "Lotto Chaima",
+        "time": "01:00 PM",
+        "result": "21 - Gallo",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
+        "lottery": "Lotto Chaima",
         "time": "02:00 PM",
-        "result": "749 A",
+        "result": "23 - Cebra",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
-        "time": "02:00 PM",
-        "result": "062 C",
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "25 - Gallina",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
+        "lottery": "Lotto Chaima",
         "time": "04:00 PM",
-        "result": "750 A",
+        "result": "40 - Avispa",
         "date": "2026-12-07"
     },
     {
-        "lottery": "Triple Zamorano",
-        "time": "04:00 PM",
-        "result": "763 C",
+        "lottery": "Lotto Chaima",
+        "time": "05:00 PM",
+        "result": "37 - Tortuga",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "06:00 PM",
+        "result": "51 - Pelicano",
+        "date": "2026-12-07"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "07:00 PM",
+        "result": "28 - Zamuro",
         "date": "2026-12-07"
     },
     {
