@@ -318,6 +318,12 @@
         "date": "2026-12-09"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "06:00 PM",
+        "result": "23 - Cebra",
+        "date": "2026-12-09"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -375,6 +381,12 @@
         "lottery": "Granjita",
         "time": "05:00 PM",
         "result": "0 - Delfin",
+        "date": "2026-12-09"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "06:00 PM",
+        "result": "2 - Toro",
         "date": "2026-12-09"
     },
     {
@@ -501,6 +513,12 @@
         "lottery": "Guacharito",
         "time": "05:30 PM",
         "result": "17 - Pavo",
+        "date": "2026-12-09"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "06:30 PM",
+        "result": "52 - Pulpo",
         "date": "2026-12-09"
     },
     {
@@ -711,6 +729,12 @@
         "lottery": "Condor",
         "time": "05:00 PM",
         "result": "21 - Gallo",
+        "date": "2026-12-09"
+    },
+    {
+        "lottery": "Condor",
+        "time": "06:00 PM",
+        "result": "0 - Delfin",
         "date": "2026-12-09"
     },
     {
