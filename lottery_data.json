@@ -54,6 +54,48 @@
         "date": "2026-12-10"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "12:00 PM",
+        "result": "035 A",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "12:00 PM",
+        "result": "347 B",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "12:00 PM",
+        "result": "611 C",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "716 A",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "953 C",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "12:00 PM",
+        "result": "368 A",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "12:00 PM",
+        "result": "046 C",
+        "date": "2026-12-10"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "19 - Chivo",
@@ -75,6 +117,12 @@
         "lottery": "Lotto Activo",
         "time": "11:00 AM",
         "result": "2 - Toro",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "12:00 PM",
+        "result": "36 - Culebra",
         "date": "2026-12-10"
     },
     {
@@ -132,6 +180,12 @@
         "date": "2026-12-10"
     },
     {
+        "lottery": "Guacharo",
+        "time": "12:00 PM",
+        "result": "71 - Guacamaya",
+        "date": "2026-12-10"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "64 - Gavilan",
@@ -153,6 +207,12 @@
         "lottery": "Guacharito",
         "time": "11:30 AM",
         "result": "5 - Leon",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "12:30 PM",
+        "result": "58 - Hormiga",
         "date": "2026-12-10"
     },
     {
@@ -180,6 +240,12 @@
         "date": "2026-12-10"
     },
     {
+        "lottery": "Selva Plus",
+        "time": "12:15 PM",
+        "result": "16 - Oso",
+        "date": "2026-12-10"
+    },
+    {
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "15 - Zorro",
@@ -204,6 +270,12 @@
         "date": "2026-12-10"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "12:00 PM",
+        "result": "14 - Paloma",
+        "date": "2026-12-10"
+    },
+    {
         "lottery": "Condor",
         "time": "10:00 AM",
         "result": "59 - Pantera",
@@ -213,6 +285,12 @@
         "lottery": "Condor",
         "time": "11:00 AM",
         "result": "17 - Pavo",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Condor",
+        "time": "12:00 PM",
+        "result": "52 - Pulpo",
         "date": "2026-12-10"
     },
     {
