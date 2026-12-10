@@ -180,6 +180,24 @@
         "date": "2026-12-10"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "273 A",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "194 B",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "087 C",
+        "date": "2026-12-10"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "578 A",
@@ -531,6 +549,12 @@
         "lottery": "Guacharo",
         "time": "06:00 PM",
         "result": "40 - Avispa",
+        "date": "2026-12-10"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "07:00 PM",
+        "result": "48 - Puercoespin",
         "date": "2026-12-10"
     },
     {
