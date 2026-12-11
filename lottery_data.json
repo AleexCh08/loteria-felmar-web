@@ -372,6 +372,12 @@
         "date": "2026-12-11"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "8 - Raton",
+        "date": "2026-12-11"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "00 - Ballena",
@@ -423,6 +429,12 @@
         "lottery": "Granjita",
         "time": "04:00 PM",
         "result": "28 - Zamuro",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "36 - Culebra",
         "date": "2026-12-11"
     },
     {
@@ -480,6 +492,12 @@
         "date": "2026-12-11"
     },
     {
+        "lottery": "Guacharo",
+        "time": "05:00 PM",
+        "result": "70 - Bisonte",
+        "date": "2026-12-11"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "79 - Calamar",
@@ -531,6 +549,12 @@
         "lottery": "Guacharito",
         "time": "04:30 PM",
         "result": "35 - Jirafa",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "31 - Lapa",
         "date": "2026-12-11"
     },
     {
@@ -588,6 +612,12 @@
         "date": "2026-12-11"
     },
     {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "22 - Camello",
+        "date": "2026-12-11"
+    },
+    {
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "00 - Ballena",
@@ -639,6 +669,12 @@
         "lottery": "Lotto Chaima",
         "time": "04:00 PM",
         "result": "47 - Pavo Real",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "05:00 PM",
+        "result": "30 - Caiman",
         "date": "2026-12-11"
     },
     {
