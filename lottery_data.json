@@ -108,6 +108,24 @@
         "date": "2026-12-11"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "751 A",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "683 B",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "322 C",
+        "date": "2026-12-11"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "063 A",
@@ -183,6 +201,18 @@
         "lottery": "Triple Zamorano",
         "time": "12:00 PM",
         "result": "445 C",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "163 A",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "913 C",
         "date": "2026-12-11"
     },
     {
@@ -483,6 +513,12 @@
         "lottery": "Condor",
         "time": "02:00 PM",
         "result": "26 - Vaca",
+        "date": "2026-12-11"
+    },
+    {
+        "lottery": "Condor",
+        "time": "03:00 PM",
+        "result": "58 - Hormiga",
         "date": "2026-12-11"
     },
     {
