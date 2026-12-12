@@ -138,6 +138,12 @@
         "date": "2026-12-12"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "36 - Culebra",
+        "date": "2026-12-12"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -180,6 +186,12 @@
         "date": "2026-12-12"
     },
     {
+        "lottery": "Granjita",
+        "time": "03:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-12-12"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "8 - Raton",
@@ -219,6 +231,12 @@
         "lottery": "Guacharo",
         "time": "02:00 PM",
         "result": "30 - Caiman",
+        "date": "2026-12-12"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "03:00 PM",
+        "result": "71 - Guacamaya",
         "date": "2026-12-12"
     },
     {
@@ -345,6 +363,12 @@
         "lottery": "Lotto Chaima",
         "time": "02:00 PM",
         "result": "30 - Caiman",
+        "date": "2026-12-12"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "16 - Oso",
         "date": "2026-12-12"
     },
     {
