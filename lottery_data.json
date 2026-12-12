@@ -216,6 +216,12 @@
         "date": "2026-12-12"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "22 - Camello",
+        "date": "2026-12-12"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -501,6 +507,24 @@
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "687 C",
+        "date": "2026-12-12"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "339 A",
+        "date": "2026-12-12"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "144 B",
+        "date": "2026-12-12"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "308 C",
         "date": "2026-12-12"
     },
     {
