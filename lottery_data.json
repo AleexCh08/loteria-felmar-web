@@ -144,6 +144,12 @@
         "date": "2026-12-13"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "02:00 PM",
+        "result": "19 - Chivo",
+        "date": "2026-12-13"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -264,6 +270,12 @@
         "date": "2026-12-13"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "45 - Garza",
+        "date": "2026-12-13"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "33 - Pescado",
@@ -297,6 +309,12 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "17 - Pavo",
+        "date": "2026-12-13"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "1 - Carnero",
         "date": "2026-12-13"
     },
     {
