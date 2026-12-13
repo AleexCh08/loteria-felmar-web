@@ -216,6 +216,12 @@
         "date": "2026-12-13"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "36 - Culebra",
+        "date": "2026-12-13"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -267,6 +273,12 @@
         "lottery": "Granjita",
         "time": "04:00 PM",
         "result": "13 - Mono",
+        "date": "2026-12-13"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "31 - Lapa",
         "date": "2026-12-13"
     },
     {
@@ -384,6 +396,12 @@
         "date": "2026-12-13"
     },
     {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "65 - Arana",
+        "date": "2026-12-13"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "33 - Pescado",
@@ -435,6 +453,12 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "36 - Culebra",
+        "date": "2026-12-13"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "35 - Jirafa",
         "date": "2026-12-13"
     },
     {
