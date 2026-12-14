@@ -354,6 +354,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "8 - Raton",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "62 - Cachicamo",
@@ -405,6 +411,12 @@
         "lottery": "Guacharo",
         "time": "04:00 PM",
         "result": "39 - Lechuza",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "05:00 PM",
+        "result": "18 - Burro",
         "date": "2026-12-14"
     },
     {
@@ -570,6 +582,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "05:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "000 A",
@@ -585,6 +603,24 @@
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "851 C",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "661 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "717 B",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "048 C",
         "date": "2026-12-14"
     },
     {
@@ -627,6 +663,12 @@
         "lottery": "Condor",
         "time": "04:00 PM",
         "result": "32 - Ardilla",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Condor",
+        "time": "05:00 PM",
+        "result": "72 - Gorila",
         "date": "2026-12-14"
     },
     {
