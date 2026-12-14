@@ -90,6 +90,24 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "420 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "938 B",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "785 C",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "519 A",
@@ -168,6 +186,18 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "718 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "702 C",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -204,6 +234,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "02:00 PM",
+        "result": "23 - Cebra",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "32 - Ardilla",
@@ -237,6 +273,12 @@
         "lottery": "Granjita",
         "time": "01:00 PM",
         "result": "18 - Burro",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "02:00 PM",
+        "result": "3 - Ciempies",
         "date": "2026-12-14"
     },
     {
@@ -318,6 +360,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "77 - Pinguino",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "44 - Chiguire",
@@ -351,6 +399,12 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "3 - Ciempies",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "83 - Buho",
         "date": "2026-12-14"
     },
     {
