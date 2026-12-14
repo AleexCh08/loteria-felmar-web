@@ -180,6 +180,24 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "693 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "226 B",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "07:00 PM",
+        "result": "953 C",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "519 A",
@@ -336,6 +354,18 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "07:00 PM",
+        "result": "427 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "07:00 PM",
+        "result": "603 C",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -393,6 +423,18 @@
         "lottery": "Lotto Activo",
         "time": "05:00 PM",
         "result": "11 - Gato",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "06:00 PM",
+        "result": "24 - Iguana",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "07:00 PM",
+        "result": "3 - Ciempies",
         "date": "2026-12-14"
     },
     {
@@ -462,6 +504,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Granjita",
+        "time": "07:00 PM",
+        "result": "25 - Gallina",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "62 - Cachicamo",
@@ -528,6 +576,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Guacharo",
+        "time": "07:00 PM",
+        "result": "74 - Turpial",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "9 - Aguila",
@@ -588,6 +642,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Guacharito",
+        "time": "06:30 PM",
+        "result": "33 - Pescado",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "44 - Chiguire",
@@ -639,6 +699,18 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "42 - Tucan",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "20 - Cochino",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "06:15 PM",
+        "result": "31 - Lapa",
         "date": "2026-12-14"
     },
     {
@@ -705,6 +777,12 @@
         "lottery": "Lotto Chaima",
         "time": "06:00 PM",
         "result": "17 - Pavo",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "07:00 PM",
+        "result": "40 - Avispa",
         "date": "2026-12-14"
     },
     {
@@ -795,6 +873,12 @@
         "lottery": "Condor",
         "time": "06:00 PM",
         "result": "51 - Pelicano",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Condor",
+        "time": "07:00 PM",
+        "result": "69 - Conejo",
         "date": "2026-12-14"
     },
     {
