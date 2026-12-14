@@ -72,6 +72,42 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "01:00 PM",
+        "result": "874 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "01:00 PM",
+        "result": "068 B",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "01:00 PM",
+        "result": "750 C",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "519 A",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "792 B",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "657 C",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "935 A",
@@ -186,6 +222,12 @@
         "date": "2026-12-14"
     },
     {
+        "lottery": "Guacharo",
+        "time": "01:00 PM",
+        "result": "47 - Pavo Real",
+        "date": "2026-12-14"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "9 - Aguila",
@@ -273,6 +315,12 @@
         "lottery": "Lotto Chaima",
         "time": "12:00 PM",
         "result": "36 - Culebra",
+        "date": "2026-12-14"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "01:00 PM",
+        "result": "49 - Pereza",
         "date": "2026-12-14"
     },
     {
