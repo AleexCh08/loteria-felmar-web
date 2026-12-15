@@ -90,6 +90,24 @@
         "date": "2026-12-15"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "828 A",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "675 B",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "932 C",
+        "date": "2026-12-15"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "345 A",
@@ -330,6 +348,12 @@
         "date": "2026-12-15"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "65 - Arana",
+        "date": "2026-12-15"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "22 - Camello",
@@ -363,6 +387,12 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "53 - Caracol",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "58 - Hormiga",
         "date": "2026-12-15"
     },
     {
