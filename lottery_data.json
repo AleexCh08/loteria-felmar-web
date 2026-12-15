@@ -396,6 +396,12 @@
         "date": "2026-12-15"
     },
     {
+        "lottery": "Guacharo",
+        "time": "05:00 PM",
+        "result": "17 - Pavo",
+        "date": "2026-12-15"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "87 - Cabra",
@@ -558,6 +564,12 @@
         "date": "2026-12-15"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "05:00 PM",
+        "result": "0 - Delfin",
+        "date": "2026-12-15"
+    },
+    {
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "612 A",
@@ -573,6 +585,24 @@
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "403 C",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "398 A",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "490 B",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "04:45 PM",
+        "result": "217 C",
         "date": "2026-12-15"
     },
     {
@@ -615,6 +645,12 @@
         "lottery": "Condor",
         "time": "04:00 PM",
         "result": "29 - Elefante",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Condor",
+        "time": "05:00 PM",
+        "result": "40 - Avispa",
         "date": "2026-12-15"
     },
     {
