@@ -126,6 +126,12 @@
         "date": "2026-12-15"
     },
     {
+        "lottery": "Guacharo",
+        "time": "12:00 PM",
+        "result": "30 - Caiman",
+        "date": "2026-12-15"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "87 - Cabra",
@@ -198,6 +204,12 @@
         "date": "2026-12-15"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "12:00 PM",
+        "result": "39 - Lechuza",
+        "date": "2026-12-15"
+    },
+    {
         "lottery": "Condor",
         "time": "10:00 AM",
         "result": "27 - Perro",
@@ -207,6 +219,12 @@
         "lottery": "Condor",
         "time": "11:00 AM",
         "result": "67 - Avestruz",
+        "date": "2026-12-15"
+    },
+    {
+        "lottery": "Condor",
+        "time": "12:00 PM",
+        "result": "68 - Jaguar",
         "date": "2026-12-15"
     },
     {
