@@ -180,6 +180,12 @@
         "date": "2026-12-16"
     },
     {
+        "lottery": "Granjita",
+        "time": "01:00 PM",
+        "result": "14 - Paloma",
+        "date": "2026-12-16"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "18 - Burro",
@@ -246,6 +252,12 @@
         "date": "2026-12-16"
     },
     {
+        "lottery": "Guacharito",
+        "time": "01:30 PM",
+        "result": "47 - Pavo Real",
+        "date": "2026-12-16"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "44 - Chiguire",
@@ -273,6 +285,12 @@
         "lottery": "Selva Plus",
         "time": "12:15 PM",
         "result": "49 - Pereza",
+        "date": "2026-12-16"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "01:15 PM",
+        "result": "88 - Erizo De Mar",
         "date": "2026-12-16"
     },
     {
@@ -309,6 +327,30 @@
         "lottery": "Lotto Chaima",
         "time": "01:00 PM",
         "result": "14 - Paloma",
+        "date": "2026-12-16"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "053 A",
+        "date": "2026-12-16"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "619 B",
+        "date": "2026-12-16"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "051 C",
+        "date": "2026-12-16"
+    },
+    {
+        "lottery": "Condor",
+        "time": "01:00 PM",
+        "result": "10 - Tigre",
         "date": "2026-12-16"
     },
     {
