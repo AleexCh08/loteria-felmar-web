@@ -1,5 +1,11 @@
 [
     {
+        "lottery": "Lotto Activo",
+        "time": "08:00 AM",
+        "result": "23 - Cebra",
+        "date": "2026-12-17"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "35 - Jirafa",
@@ -8,6 +14,18 @@
     {
         "lottery": "Guacharo",
         "time": "08:00 AM",
+        "result": "65 - Arana",
+        "date": "2026-12-17"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "08:30 AM",
+        "result": "78 - Antilope",
+        "date": "2026-12-17"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "08:15 AM",
         "result": "65 - Arana",
         "date": "2026-12-17"
     },
