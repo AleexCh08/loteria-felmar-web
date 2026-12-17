@@ -72,6 +72,12 @@
         "date": "2026-12-17"
     },
     {
+        "lottery": "Granjita",
+        "time": "11:00 AM",
+        "result": "9 - Aguila",
+        "date": "2026-12-17"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "65 - Arana",
@@ -87,6 +93,12 @@
         "lottery": "Guacharo",
         "time": "10:00 AM",
         "result": "68 - Jaguar",
+        "date": "2026-12-17"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "11:00 AM",
+        "result": "6 - Rana",
         "date": "2026-12-17"
     },
     {
@@ -141,6 +153,12 @@
         "lottery": "Lotto Chaima",
         "time": "10:00 AM",
         "result": "48 - Puercoespin",
+        "date": "2026-12-17"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "11:00 AM",
+        "result": "50 - Canario",
         "date": "2026-12-17"
     },
     {
