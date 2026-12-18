@@ -72,6 +72,24 @@
         "date": "2026-12-18"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "752 A",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "986 B",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "844 C",
+        "date": "2026-12-18"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "120 A",
@@ -126,6 +144,12 @@
         "date": "2026-12-18"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "01:00 PM",
+        "result": "35 - Jirafa",
+        "date": "2026-12-18"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "3 - Ciempies",
@@ -156,6 +180,12 @@
         "date": "2026-12-18"
     },
     {
+        "lottery": "Granjita",
+        "time": "01:00 PM",
+        "result": "35 - Jirafa",
+        "date": "2026-12-18"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "5 - Leon",
@@ -183,6 +213,12 @@
         "lottery": "Guacharo",
         "time": "12:00 PM",
         "result": "31 - Lapa",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "01:00 PM",
+        "result": "64 - Gavilan",
         "date": "2026-12-18"
     },
     {
@@ -273,6 +309,12 @@
         "lottery": "Lotto Chaima",
         "time": "12:00 PM",
         "result": "27 - Perro",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "01:00 PM",
+        "result": "15 - Zorro",
         "date": "2026-12-18"
     },
     {
