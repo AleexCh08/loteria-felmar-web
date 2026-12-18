@@ -594,6 +594,12 @@
         "date": "2026-12-18"
     },
     {
+        "lottery": "Guacharito",
+        "time": "06:30 PM",
+        "result": "48 - Puercoespin",
+        "date": "2026-12-18"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "72 - Gorila",
@@ -651,6 +657,12 @@
         "lottery": "Selva Plus",
         "time": "05:15 PM",
         "result": "29 - Elefante",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "06:15 PM",
+        "result": "40 - Avispa",
         "date": "2026-12-18"
     },
     {
@@ -801,6 +813,12 @@
         "lottery": "Condor",
         "time": "05:00 PM",
         "result": "27 - Perro",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Condor",
+        "time": "06:00 PM",
+        "result": "01 - Carnero",
         "date": "2026-12-18"
     },
     {
