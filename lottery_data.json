@@ -12,9 +12,21 @@
         "date": "2026-12-18"
     },
     {
+        "lottery": "Granjita",
+        "time": "09:00 AM",
+        "result": "15 - Zorro",
+        "date": "2026-12-18"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "5 - Leon",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "09:00 AM",
+        "result": "26 - Vaca",
         "date": "2026-12-18"
     },
     {
@@ -33,6 +45,12 @@
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "5 - Leon",
+        "date": "2026-12-18"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "09:00 AM",
+        "result": "51 - Pelicano",
         "date": "2026-12-18"
     }
 ]
