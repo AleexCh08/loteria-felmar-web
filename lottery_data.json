@@ -72,6 +72,42 @@
         "date": "2026-12-19"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "058 A",
+        "date": "2026-12-19"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "737 B",
+        "date": "2026-12-19"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "756 C",
+        "date": "2026-12-19"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "111 A",
+        "date": "2026-12-19"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "605 B",
+        "date": "2026-12-19"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "216 C",
+        "date": "2026-12-19"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "951 A",
@@ -186,6 +222,12 @@
         "date": "2026-12-19"
     },
     {
+        "lottery": "Guacharo",
+        "time": "01:00 PM",
+        "result": "57 - Pato",
+        "date": "2026-12-19"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "5 - Leon",
@@ -273,6 +315,12 @@
         "lottery": "Lotto Chaima",
         "time": "12:00 PM",
         "result": "38 - Bufalo",
+        "date": "2026-12-19"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "01:00 PM",
+        "result": "7 - Perico",
         "date": "2026-12-19"
     },
     {
