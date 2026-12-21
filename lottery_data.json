@@ -66,6 +66,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "11:00 AM",
+        "result": "18 - Burro",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "7 - Perico",
@@ -84,6 +90,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Granjita",
+        "time": "11:00 AM",
+        "result": "2 - Toro",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "58 - Hormiga",
@@ -99,6 +111,12 @@
         "lottery": "Guacharo",
         "time": "10:00 AM",
         "result": "28 - Zamuro",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "11:00 AM",
+        "result": "45 - Garza",
         "date": "2026-12-21"
     },
     {
@@ -153,6 +171,12 @@
         "lottery": "Lotto Chaima",
         "time": "10:00 AM",
         "result": "18 - Burro",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "11:00 AM",
+        "result": "36 - Culebra",
         "date": "2026-12-21"
     },
     {
