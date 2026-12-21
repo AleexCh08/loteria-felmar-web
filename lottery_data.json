@@ -234,6 +234,24 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "943 A",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "703 B",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "819 C",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Triple Caracas",
         "time": "01:00 PM",
         "result": "864 A",
@@ -270,6 +288,24 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "362 A",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "043 B",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "797 C",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Triple Caliente",
         "time": "01:00 PM",
         "result": "631 A",
@@ -303,6 +339,24 @@
         "lottery": "Triple Caliente",
         "time": "04:30 PM",
         "result": "309 C",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "913 A",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "236 B",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "737 C",
         "date": "2026-12-21"
     },
     {
@@ -648,6 +702,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Guacharito",
+        "time": "07:30 PM",
+        "result": "00 - Ballena",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "93 - Gaviota",
@@ -711,6 +771,12 @@
         "lottery": "Selva Plus",
         "time": "06:15 PM",
         "result": "6 - Rana",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "07:15 PM",
+        "result": "64 - Gavilan",
         "date": "2026-12-21"
     },
     {
@@ -873,6 +939,12 @@
         "lottery": "Condor",
         "time": "06:00 PM",
         "result": "74 - Turpial",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Condor",
+        "time": "07:00 PM",
+        "result": "00 - Ballena",
         "date": "2026-12-21"
     },
     {
