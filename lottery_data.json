@@ -138,6 +138,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Granjita",
+        "time": "12:00 PM",
+        "result": "27 - Perro",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "58 - Hormiga",
@@ -216,6 +222,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Selva Plus",
+        "time": "12:15 PM",
+        "result": "27 - Perro",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "53 - Caracol",
@@ -255,6 +267,12 @@
         "lottery": "Condor",
         "time": "11:00 AM",
         "result": "50 - Canario",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Condor",
+        "time": "12:00 PM",
+        "result": "16 - Oso",
         "date": "2026-12-21"
     },
     {
