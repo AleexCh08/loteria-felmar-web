@@ -36,6 +36,24 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "341 A",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "633 B",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "258 C",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "812 A",
@@ -138,6 +156,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Guacharito",
+        "time": "11:30 AM",
+        "result": "20 - Cochino",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "93 - Gaviota",
@@ -153,6 +177,12 @@
         "lottery": "Selva Plus",
         "time": "10:15 AM",
         "result": "97 - Loro",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "11:15 AM",
+        "result": "12 - Caballo",
         "date": "2026-12-21"
     },
     {
@@ -183,6 +213,12 @@
         "lottery": "Condor",
         "time": "10:00 AM",
         "result": "44 - Chiguire",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Condor",
+        "time": "11:00 AM",
+        "result": "50 - Canario",
         "date": "2026-12-21"
     },
     {
