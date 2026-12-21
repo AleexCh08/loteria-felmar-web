@@ -126,6 +126,24 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "864 A",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "337 B",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "156 C",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Triple Caliente",
         "time": "01:00 PM",
         "result": "631 A",
@@ -165,6 +183,18 @@
         "lottery": "Triple Zamorano",
         "time": "12:00 PM",
         "result": "054 C",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "539 A",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "815 C",
         "date": "2026-12-21"
     },
     {
@@ -246,6 +276,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Granjita",
+        "time": "02:00 PM",
+        "result": "31 - Lapa",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "58 - Hormiga",
@@ -324,6 +360,12 @@
         "date": "2026-12-21"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "5 - Leon",
+        "date": "2026-12-21"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "93 - Gaviota",
@@ -357,6 +399,12 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "1 - Carnero",
+        "date": "2026-12-21"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "58 - Hormiga",
         "date": "2026-12-21"
     },
     {
