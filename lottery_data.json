@@ -396,6 +396,12 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "06:00 PM",
+        "result": "18 - Burro",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "25 - Gallina",
@@ -588,6 +594,12 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Guacharito",
+        "time": "06:30 PM",
+        "result": "58 - Hormiga",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "69 - Conejo",
@@ -645,6 +657,12 @@
         "lottery": "Selva Plus",
         "time": "05:15 PM",
         "result": "66 - Lobo",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "06:15 PM",
+        "result": "50 - Canario",
         "date": "2026-12-22"
     },
     {
@@ -795,6 +813,12 @@
         "lottery": "Condor",
         "time": "05:00 PM",
         "result": "68 - Jaguar",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Condor",
+        "time": "06:00 PM",
+        "result": "72 - Gorila",
         "date": "2026-12-22"
     },
     {
