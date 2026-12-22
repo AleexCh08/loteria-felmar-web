@@ -144,6 +144,24 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "05:00 PM",
+        "result": "842 A",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "05:00 PM",
+        "result": "577 B",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "05:00 PM",
+        "result": "092 C",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "981 A",
@@ -354,6 +372,12 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "10 - Tigre",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "25 - Gallina",
@@ -528,6 +552,12 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "45 - Garza",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "69 - Conejo",
@@ -579,6 +609,12 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "59 - Pantera",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "66 - Lobo",
         "date": "2026-12-22"
     },
     {
@@ -717,6 +753,12 @@
         "lottery": "Condor",
         "time": "04:00 PM",
         "result": "52 - Pulpo",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Condor",
+        "time": "05:00 PM",
+        "result": "68 - Jaguar",
         "date": "2026-12-22"
     },
     {
