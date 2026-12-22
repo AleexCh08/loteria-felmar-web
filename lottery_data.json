@@ -6,9 +6,21 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Granjita",
+        "time": "08:00 AM",
+        "result": "25 - Gallina",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "42 - Tucan",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "08:30 AM",
+        "result": "90 - Huron",
         "date": "2026-12-22"
     },
     {
