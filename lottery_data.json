@@ -108,6 +108,24 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "406 A",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "159 B",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "03:00 PM",
+        "result": "044 C",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "981 A",
@@ -228,6 +246,12 @@
         "date": "2026-12-22"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "31 - Lapa",
+        "date": "2026-12-22"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "25 - Gallina",
@@ -309,6 +333,12 @@
         "lottery": "Guacharo",
         "time": "02:00 PM",
         "result": "30 - Caiman",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "03:00 PM",
+        "result": "59 - Pantera",
         "date": "2026-12-22"
     },
     {
@@ -435,6 +465,12 @@
         "lottery": "Lotto Chaima",
         "time": "02:00 PM",
         "result": "1 - Carnero",
+        "date": "2026-12-22"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "45 - Garza",
         "date": "2026-12-22"
     },
     {
