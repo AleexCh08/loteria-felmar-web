@@ -240,6 +240,12 @@
         "date": "2026-12-23"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "03:00 PM",
+        "result": "9 - Aguila",
+        "date": "2026-12-23"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "17 - Pavo",
@@ -282,6 +288,12 @@
         "date": "2026-12-23"
     },
     {
+        "lottery": "Granjita",
+        "time": "03:00 PM",
+        "result": "16 - Oso",
+        "date": "2026-12-23"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "44 - Chiguire",
@@ -321,6 +333,12 @@
         "lottery": "Guacharo",
         "time": "02:00 PM",
         "result": "42 - Tucan",
+        "date": "2026-12-23"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "03:00 PM",
+        "result": "24 - Iguana",
         "date": "2026-12-23"
     },
     {
@@ -450,6 +468,12 @@
         "date": "2026-12-23"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "17 - Pavo",
+        "date": "2026-12-23"
+    },
+    {
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "082 A",
@@ -495,6 +519,12 @@
         "lottery": "Condor",
         "time": "02:00 PM",
         "result": "09 - Aguila",
+        "date": "2026-12-23"
+    },
+    {
+        "lottery": "Condor",
+        "time": "03:00 PM",
+        "result": "56 - Tiburon",
         "date": "2026-12-23"
     },
     {
