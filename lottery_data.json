@@ -552,6 +552,12 @@
         "date": "2026-12-23"
     },
     {
+        "lottery": "Guacharito",
+        "time": "05:30 PM",
+        "result": "39 - Lechuza",
+        "date": "2026-12-23"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "71 - Guacamaya",
@@ -603,6 +609,12 @@
         "lottery": "Selva Plus",
         "time": "04:15 PM",
         "result": "49 - Pereza",
+        "date": "2026-12-23"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "05:15 PM",
+        "result": "78 - Antilope",
         "date": "2026-12-23"
     },
     {
