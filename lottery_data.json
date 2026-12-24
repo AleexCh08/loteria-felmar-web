@@ -270,6 +270,12 @@
         "date": "2026-12-24"
     },
     {
+        "lottery": "Guacharo",
+        "time": "03:00 PM",
+        "result": "43 - Mariposa",
+        "date": "2026-12-24"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "62 - Cachicamo",
@@ -393,6 +399,12 @@
         "lottery": "Lotto Chaima",
         "time": "02:00 PM",
         "result": "32 - Ardilla",
+        "date": "2026-12-24"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "03:00 PM",
+        "result": "27 - Perro",
         "date": "2026-12-24"
     },
     {
