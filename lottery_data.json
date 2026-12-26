@@ -162,6 +162,24 @@
         "date": "2026-12-26"
     },
     {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "065 A",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "805 B",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "530 C",
+        "date": "2026-12-26"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "386 A",
@@ -183,6 +201,18 @@
         "lottery": "Triple Zamorano",
         "time": "12:00 PM",
         "result": "478 C",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "483 A",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "689 C",
         "date": "2026-12-26"
     },
     {
@@ -282,6 +312,12 @@
         "date": "2026-12-26"
     },
     {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "34 - Venado",
+        "date": "2026-12-26"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "69 - Conejo",
@@ -327,6 +363,12 @@
         "lottery": "Guacharo",
         "time": "03:00 PM",
         "result": "37 - Tortuga",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "04:00 PM",
+        "result": "35 - Jirafa",
         "date": "2026-12-26"
     },
     {
@@ -471,6 +513,12 @@
         "lottery": "Lotto Chaima",
         "time": "03:00 PM",
         "result": "34 - Venado",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "04:00 PM",
+        "result": "19 - Chivo",
         "date": "2026-12-26"
     },
     {
