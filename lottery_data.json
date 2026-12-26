@@ -144,6 +144,12 @@
         "date": "2026-12-26"
     },
     {
+        "lottery": "Guacharito",
+        "time": "11:30 AM",
+        "result": "60 - Camaleon",
+        "date": "2026-12-26"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "83 - Buho",
@@ -159,6 +165,12 @@
         "lottery": "Selva Plus",
         "time": "10:15 AM",
         "result": "92 - Cisne",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "11:15 AM",
+        "result": "33 - Pescado",
         "date": "2026-12-26"
     },
     {
