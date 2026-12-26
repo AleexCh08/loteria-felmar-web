@@ -528,6 +528,12 @@
         "date": "2026-12-26"
     },
     {
+        "lottery": "Guacharo",
+        "time": "07:00 PM",
+        "result": "16 - Oso",
+        "date": "2026-12-26"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "77 - Pinguino",
@@ -726,6 +732,12 @@
         "date": "2026-12-26"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "07:00 PM",
+        "result": "45 - Garza",
+        "date": "2026-12-26"
+    },
+    {
         "lottery": "Triple Tachira",
         "time": "01:15 PM",
         "result": "417 A",
@@ -813,6 +825,12 @@
         "lottery": "Condor",
         "time": "06:00 PM",
         "result": "57 - Pato",
+        "date": "2026-12-26"
+    },
+    {
+        "lottery": "Condor",
+        "time": "07:00 PM",
+        "result": "72 - Gorila",
         "date": "2026-12-26"
     },
     {
