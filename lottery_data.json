@@ -198,6 +198,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "05:00 PM",
+        "result": "31 - Lapa",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "21 - Gallo",
@@ -252,6 +258,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Granjita",
+        "time": "05:00 PM",
+        "result": "24 - Iguana",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "38 - Bufalo",
@@ -303,6 +315,12 @@
         "lottery": "Guacharo",
         "time": "04:00 PM",
         "result": "48 - Puercoespin",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "05:00 PM",
+        "result": "46 - Puma",
         "date": "2026-12-27"
     },
     {
@@ -468,6 +486,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "05:00 PM",
+        "result": "32 - Ardilla",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Condor",
         "time": "01:00 PM",
         "result": "41 - Canguro",
@@ -507,6 +531,12 @@
         "lottery": "Condor",
         "time": "04:00 PM",
         "result": "37 - Tortuga",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Condor",
+        "time": "05:00 PM",
+        "result": "52 - Pulpo",
         "date": "2026-12-27"
     },
     {
