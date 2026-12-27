@@ -12,9 +12,21 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Granjita",
+        "time": "09:00 AM",
+        "result": "18 - Burro",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "38 - Bufalo",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "09:00 AM",
+        "result": "74 - Turpial",
         "date": "2026-12-27"
     },
     {
@@ -33,6 +45,18 @@
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "41 - Canguro",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "09:00 AM",
+        "result": "21 - Gallo",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Condor",
+        "time": "09:00 AM",
+        "result": "0 - Delfin",
         "date": "2026-12-27"
     }
 ]
