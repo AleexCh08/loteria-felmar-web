@@ -90,6 +90,24 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "166 A",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "817 B",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "02:00 PM",
+        "result": "350 C",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "0 - Delfin",
@@ -123,6 +141,12 @@
         "lottery": "Lotto Activo",
         "time": "01:00 PM",
         "result": "30 - Caiman",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "02:00 PM",
+        "result": "16 - Oso",
         "date": "2026-12-27"
     },
     {
@@ -162,6 +186,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Granjita",
+        "time": "02:00 PM",
+        "result": "12 - Caballo",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "38 - Bufalo",
@@ -195,6 +225,12 @@
         "lottery": "Guacharo",
         "time": "01:00 PM",
         "result": "70 - Bisonte",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "02:00 PM",
+        "result": "57 - Pato",
         "date": "2026-12-27"
     },
     {
@@ -306,6 +342,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "02:00 PM",
+        "result": "47 - Pavo Real",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Condor",
         "time": "01:00 PM",
         "result": "41 - Canguro",
@@ -327,6 +369,12 @@
         "lottery": "Condor",
         "time": "12:00 PM",
         "result": "42 - Tucan",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Condor",
+        "time": "02:00 PM",
+        "result": "07 - Perico",
         "date": "2026-12-27"
     },
     {
