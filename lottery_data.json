@@ -162,6 +162,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Guacharo",
+        "time": "01:00 PM",
+        "result": "70 - Bisonte",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "44 - Chiguire",
@@ -249,6 +255,12 @@
         "lottery": "Lotto Chaima",
         "time": "12:00 PM",
         "result": "15 - Zorro",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "01:00 PM",
+        "result": "29 - Elefante",
         "date": "2026-12-27"
     },
     {
