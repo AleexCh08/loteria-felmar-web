@@ -162,6 +162,24 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "06:00 PM",
+        "result": "497 A",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "06:00 PM",
+        "result": "025 B",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "06:00 PM",
+        "result": "231 C",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "0 - Delfin",
@@ -339,6 +357,12 @@
         "lottery": "Guacharo",
         "time": "05:00 PM",
         "result": "46 - Puma",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "06:00 PM",
+        "result": "13 - Mono",
         "date": "2026-12-27"
     },
     {
@@ -522,6 +546,12 @@
         "date": "2026-12-27"
     },
     {
+        "lottery": "Lotto Chaima",
+        "time": "06:00 PM",
+        "result": "1 - Carnero",
+        "date": "2026-12-27"
+    },
+    {
         "lottery": "Condor",
         "time": "01:00 PM",
         "result": "41 - Canguro",
@@ -567,6 +597,12 @@
         "lottery": "Condor",
         "time": "05:00 PM",
         "result": "52 - Pulpo",
+        "date": "2026-12-27"
+    },
+    {
+        "lottery": "Condor",
+        "time": "06:00 PM",
+        "result": "53 - Caracol",
         "date": "2026-12-27"
     },
     {
