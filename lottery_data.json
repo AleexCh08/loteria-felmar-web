@@ -186,6 +186,18 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "346 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "02:00 PM",
+        "result": "037 C",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "32 - Ardilla",
@@ -348,6 +360,12 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Guacharito",
+        "time": "02:30 PM",
+        "result": "30 - Caiman",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "43 - Mariposa",
@@ -381,6 +399,12 @@
         "lottery": "Selva Plus",
         "time": "01:15 PM",
         "result": "79 - Calamar",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "02:15 PM",
+        "result": "96 - Caballito De Mar",
         "date": "2026-12-28"
     },
     {
