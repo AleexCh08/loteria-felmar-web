@@ -90,6 +90,60 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "964 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "476 B",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "12:45 PM",
+        "result": "611 C",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "124 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "663 B",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "01:00 PM",
+        "result": "870 C",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "347 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "948 B",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "01:00 PM",
+        "result": "935 C",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "918 A",
@@ -98,6 +152,18 @@
     {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
+        "result": "962 C",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "12:00 PM",
+        "result": "657 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "12:00 PM",
         "result": "962 C",
         "date": "2026-12-28"
     },
@@ -168,6 +234,12 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Granjita",
+        "time": "01:00 PM",
+        "result": "31 - Lapa",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "00 - Ballena",
@@ -234,6 +306,12 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Guacharito",
+        "time": "01:30 PM",
+        "result": "9 - Aguila",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "43 - Mariposa",
@@ -261,6 +339,12 @@
         "lottery": "Selva Plus",
         "time": "12:15 PM",
         "result": "38 - Bufalo",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "01:15 PM",
+        "result": "79 - Calamar",
         "date": "2026-12-28"
     },
     {
@@ -297,6 +381,30 @@
         "lottery": "Lotto Chaima",
         "time": "01:00 PM",
         "result": "50 - Canario",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "078 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "483 B",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Tachira",
+        "time": "01:15 PM",
+        "result": "469 C",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Condor",
+        "time": "01:00 PM",
+        "result": "62 - Cachicamo",
         "date": "2026-12-28"
     },
     {
