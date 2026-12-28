@@ -126,6 +126,24 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "293 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "173 B",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "04:00 PM",
+        "result": "787 C",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Triple Zulia",
         "time": "12:45 PM",
         "result": "964 A",
@@ -213,6 +231,18 @@
         "lottery": "Triple Zamorano",
         "time": "02:00 PM",
         "result": "037 C",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "486 A",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "04:00 PM",
+        "result": "950 C",
         "date": "2026-12-28"
     },
     {
@@ -318,6 +348,12 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Granjita",
+        "time": "04:00 PM",
+        "result": "15 - Zorro",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "00 - Ballena",
@@ -420,6 +456,12 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Guacharito",
+        "time": "04:30 PM",
+        "result": "84 - Camaron",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "43 - Mariposa",
@@ -465,6 +507,12 @@
         "lottery": "Selva Plus",
         "time": "03:15 PM",
         "result": "91 - Morrocoy",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "04:15 PM",
+        "result": "14 - Paloma",
         "date": "2026-12-28"
     },
     {
@@ -573,6 +621,12 @@
         "lottery": "Condor",
         "time": "03:00 PM",
         "result": "60 - Camaleon",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Condor",
+        "time": "04:00 PM",
+        "result": "11 - Gato",
         "date": "2026-12-28"
     },
     {
