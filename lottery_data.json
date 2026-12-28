@@ -264,6 +264,12 @@
         "date": "2026-12-28"
     },
     {
+        "lottery": "Lotto Activo",
+        "time": "04:00 PM",
+        "result": "11 - Gato",
+        "date": "2026-12-28"
+    },
+    {
         "lottery": "Granjita",
         "time": "08:00 AM",
         "result": "35 - Jirafa",
@@ -357,6 +363,12 @@
         "lottery": "Guacharo",
         "time": "03:00 PM",
         "result": "46 - Puma",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "04:00 PM",
+        "result": "65 - Arana",
         "date": "2026-12-28"
     },
     {
@@ -501,6 +513,12 @@
         "lottery": "Lotto Chaima",
         "time": "03:00 PM",
         "result": "43 - Mariposa",
+        "date": "2026-12-28"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "04:00 PM",
+        "result": "00 - Ballena",
         "date": "2026-12-28"
     },
     {
