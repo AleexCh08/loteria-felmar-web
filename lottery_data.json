@@ -18,6 +18,36 @@
         "date": "2026-12-29"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "179 A",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "724 B",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "681 C",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "597 A",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "610 C",
+        "date": "2026-12-29"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "0 - Delfin",
@@ -45,6 +75,12 @@
         "lottery": "Granjita",
         "time": "09:00 AM",
         "result": "26 - Vaca",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "10:00 AM",
+        "result": "23 - Zebra",
         "date": "2026-12-29"
     },
     {
@@ -78,6 +114,12 @@
         "date": "2026-12-29"
     },
     {
+        "lottery": "Guacharito",
+        "time": "10:30 AM",
+        "result": "31 - Lapa",
+        "date": "2026-12-29"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "53 - Caracol",
@@ -87,6 +129,12 @@
         "lottery": "Selva Plus",
         "time": "09:15 AM",
         "result": "26 - Vaca",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "10:15 AM",
+        "result": "85 - Hamster",
         "date": "2026-12-29"
     },
     {
