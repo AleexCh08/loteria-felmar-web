@@ -36,6 +36,12 @@
         "date": "2026-12-29"
     },
     {
+        "lottery": "Granjita",
+        "time": "09:00 AM",
+        "result": "26 - Vaca",
+        "date": "2026-12-29"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "29 - Elefante",
@@ -54,9 +60,21 @@
         "date": "2026-12-29"
     },
     {
+        "lottery": "Guacharito",
+        "time": "09:30 AM",
+        "result": "70 - Bisonte",
+        "date": "2026-12-29"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "53 - Caracol",
+        "date": "2026-12-29"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "09:15 AM",
+        "result": "26 - Vaca",
         "date": "2026-12-29"
     },
     {
