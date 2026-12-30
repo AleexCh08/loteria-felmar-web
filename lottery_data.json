@@ -18,6 +18,24 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "091 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "658 B",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "10:00 AM",
+        "result": "118 C",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "5 - Leon",
@@ -27,6 +45,12 @@
         "lottery": "Lotto Activo",
         "time": "09:00 AM",
         "result": "6 - Rana",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "10:00 AM",
+        "result": "28 - Zamuro",
         "date": "2026-12-30"
     },
     {
@@ -54,9 +78,21 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Guacharo",
+        "time": "10:00 AM",
+        "result": "20 - Cochino",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Guacharito",
         "time": "08:30 AM",
         "result": "71 - Guacamaya",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Guacharito",
+        "time": "09:30 AM",
+        "result": "17 - Pavo",
         "date": "2026-12-30"
     },
     {
@@ -81,6 +117,12 @@
         "lottery": "Lotto Chaima",
         "time": "09:00 AM",
         "result": "19 - Chivo",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Condor",
+        "time": "10:00 AM",
+        "result": "21 - Gallo",
         "date": "2026-12-30"
     },
     {
