@@ -234,6 +234,24 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "195 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "458 B",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Zulia",
+        "time": "07:05 PM",
+        "result": "707 C",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Triple Caracas",
         "time": "01:00 PM",
         "result": "143 A",
@@ -270,6 +288,24 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "216 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "857 B",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Caracas",
+        "time": "07:00 PM",
+        "result": "556 C",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Triple Caliente",
         "time": "01:00 PM",
         "result": "812 A",
@@ -303,6 +339,24 @@
         "lottery": "Triple Caliente",
         "time": "04:30 PM",
         "result": "405 C",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "613 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "658 B",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Caliente",
+        "time": "07:10 PM",
+        "result": "444 C",
         "date": "2026-12-30"
     },
     {
@@ -504,6 +558,12 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Granjita",
+        "time": "07:00 PM",
+        "result": "26 - Vaca",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "16 - Oso",
@@ -642,6 +702,12 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Guacharito",
+        "time": "07:30 PM",
+        "result": "15 - Zorro",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "28 - Zamuro",
@@ -705,6 +771,12 @@
         "lottery": "Selva Plus",
         "time": "06:15 PM",
         "result": "13 - Mono",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "07:15 PM",
+        "result": "54 - Grillo",
         "date": "2026-12-30"
     },
     {
