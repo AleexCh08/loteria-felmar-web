@@ -36,6 +36,18 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "269 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Zamorano",
+        "time": "10:00 AM",
+        "result": "162 C",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "5 - Leon",
@@ -63,6 +75,12 @@
         "lottery": "Granjita",
         "time": "09:00 AM",
         "result": "6 - Rana",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Granjita",
+        "time": "10:00 AM",
+        "result": "26 - Vaca",
         "date": "2026-12-30"
     },
     {
@@ -96,6 +114,12 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Guacharito",
+        "time": "10:30 AM",
+        "result": "38 - Bufalo",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "28 - Zamuro",
@@ -108,6 +132,12 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Selva Plus",
+        "time": "10:15 AM",
+        "result": "39 - Lechuza",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "43 - Mariposa",
@@ -117,6 +147,12 @@
         "lottery": "Lotto Chaima",
         "time": "09:00 AM",
         "result": "19 - Chivo",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "10:00 AM",
+        "result": "39 - Lechuza",
         "date": "2026-12-30"
     },
     {
