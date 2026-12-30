@@ -36,6 +36,24 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "820 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "509 B",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "11:00 AM",
+        "result": "487 C",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Triple Zamorano",
         "time": "10:00 AM",
         "result": "269 A",
@@ -138,6 +156,12 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Guacharito",
+        "time": "11:30 AM",
+        "result": "27 - Perro",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Selva Plus",
         "time": "08:15 AM",
         "result": "28 - Zamuro",
@@ -153,6 +177,12 @@
         "lottery": "Selva Plus",
         "time": "10:15 AM",
         "result": "39 - Lechuza",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Selva Plus",
+        "time": "11:15 AM",
+        "result": "87 - Cabra",
         "date": "2026-12-30"
     },
     {
