@@ -1,8 +1,32 @@
 [
     {
+        "lottery": "Triple Chance",
+        "time": "09:00 AM",
+        "result": "801 A",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "09:00 AM",
+        "result": "343 B",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Triple Chance",
+        "time": "09:00 AM",
+        "result": "157 C",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Lotto Activo",
         "time": "08:00 AM",
         "result": "5 - Leon",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Lotto Activo",
+        "time": "09:00 AM",
+        "result": "6 - Rana",
         "date": "2026-12-30"
     },
     {
@@ -12,9 +36,21 @@
         "date": "2026-12-30"
     },
     {
+        "lottery": "Granjita",
+        "time": "09:00 AM",
+        "result": "6 - Rana",
+        "date": "2026-12-30"
+    },
+    {
         "lottery": "Guacharo",
         "time": "08:00 AM",
         "result": "16 - Oso",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Guacharo",
+        "time": "09:00 AM",
+        "result": "36 - Culebra",
         "date": "2026-12-30"
     },
     {
@@ -33,6 +69,18 @@
         "lottery": "Lotto Chaima",
         "time": "08:00 AM",
         "result": "43 - Mariposa",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Lotto Chaima",
+        "time": "09:00 AM",
+        "result": "19 - Chivo",
+        "date": "2026-12-30"
+    },
+    {
+        "lottery": "Condor",
+        "time": "09:00 AM",
+        "result": "41 - Canguro",
         "date": "2026-12-30"
     }
 ]
